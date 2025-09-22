@@ -11,7 +11,7 @@ const dotenv=require('dotenv')
 dotenv.config();
 async function connection(){
     await mongoose.connect(process.env.mongodburl)
-    console.log(process.env.mongodburl)
+
 }
 
 let productSchema=new mongoose.Schema({
